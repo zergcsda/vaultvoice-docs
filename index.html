@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VaultVoice — 100% Offline Voice Transcription & Meeting Notes</title>
+  <meta name="description" content="Record, transcribe, separate speakers, and summarize meetings 100% on-device. Zero cloud uploads, works in Airplane Mode.">
+  <style>
+    :root {
+      --bg: #0B0D10;
+      --surface: #14181F;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --emerald: #34D399;
+      --emerald-bg: rgba(16, 185, 129, 0.14);
+      --crimson: #FF3B30;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 24px 0; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 700; font-size: 1.1rem; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--crimson); box-shadow: 0 0 12px rgba(255,59,48,0.6); }
+    nav { display: flex; gap: 22px; font-size: 0.94rem; }
+    nav a { color: var(--muted); text-decoration: none; transition: color 0.15s; }
+    nav a:hover, nav a.active { color: var(--text); }
+    .hero { padding: 72px 0 56px; text-align: center; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--emerald-bg); color: var(--emerald);
+      font-size: 0.85rem; font-weight: 600; margin-bottom: 24px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 18px; }
+    .subtitle { max-width: 640px; margin: 0 auto 32px; color: var(--muted); font-size: 1.08rem; }
+    .cta-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 13px 24px; border-radius: 12px;
+      font-weight: 600; font-size: 0.95rem; text-decoration: none;
+    }
+    .btn-primary { background: var(--text); color: var(--bg); }
+    .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px; padding: 20px 0 64px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 24px;
+    }
+    .card h2 { font-size: 1.08rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    footer {
+      border-top: 1px solid var(--border); padding: 28px 0 44px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+      color: var(--muted); font-size: 0.88rem;
+    }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html"><span class="dot"></span>VaultVoice</a>
+      <nav>
+        <a class="active" href="index.html">Overview</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="badge">● 100% On-Device · Airplane Mode Verified</div>
+        <h1>Private Voice Transcription.<br>Zero Cloud Uploads.</h1>
+        <p class="subtitle">
+          Record meetings, transcribe speech with timestamps, separate speakers, and generate structured summaries entirely on your iPhone. No accounts, no bots, no per-minute cloud fees.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="support.html">Get Support</a>
+          <a class="btn btn-secondary" href="privacy.html">Read Privacy Commitment</a>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Long-Session Recording</h2>
+          <p>Reliable background recording with automatic segment saving, interruption recovery, and external audio import.</p>
+        </article>
+        <article class="card">
+          <h2>Local Speech-to-Text</h2>
+          <p>Fast on-device transcription for English, Chinese, and Japanese with clickable timestamps that jump straight to the exact second.</p>
+        </article>
+        <article class="card">
+          <h2>Offline Speaker &amp; Summaries</h2>
+          <p>Separate speakers locally and generate structured meeting minutes, action items, or interview notes without internet access.</p>
+        </article>
+        <article class="card">
+          <h2>Clean Workflow Export</h2>
+          <p>Export Markdown, SRT subtitles, formatted notes, or original audio files directly to your personal knowledge base.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 VaultVoice. All rights reserved.</span>
+      <span>Contact: <a href="mailto:support@keepsub.com">support@keepsub.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>
